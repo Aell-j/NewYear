@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\formcongratulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\formcongratulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\formcongratulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\formcongratulate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\formname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\formname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\formname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\formname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|c:\\users\\\u0430\u044D\u043B\u0438\u043D\u0430\\desktop\\academytop\\c#\\newyear\\newyear\\formname.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{846CE948-74AD-448E-80EB-D8C6B2073707}|NewYear\\NewYear.csproj|solutionrelative:newyear\\formname.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormCongratulate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormCongratulate.cs",
+              "RelativeDocumentMoniker": "NewYear\\FormCongratulate.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormCongratulate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "NewYear\\FormCongratulate.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:31:18.835Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormName.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.cs",
+              "RelativeDocumentMoniker": "NewYear\\FormName.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "NewYear\\FormName.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:27:39.859Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormCongratulate.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormCongratulate.cs",
+              "RelativeDocumentMoniker": "NewYear\\FormCongratulate.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormCongratulate.cs*",
+              "RelativeToolTip": "NewYear\\FormCongratulate.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:40:42.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormName.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.cs",
+              "RelativeDocumentMoniker": "NewYear\\FormName.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.cs",
+              "RelativeToolTip": "NewYear\\FormName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:31:36.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\Program.cs",
+              "RelativeDocumentMoniker": "NewYear\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\Program.cs",
+              "RelativeToolTip": "NewYear\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:41:58.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormName.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.Designer.cs",
+              "RelativeDocumentMoniker": "NewYear\\FormName.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u044D\u043B\u0438\u043D\u0430\\Desktop\\AcademyTop\\C#\\NewYear\\NewYear\\FormName.Designer.cs",
+              "RelativeToolTip": "NewYear\\FormName.Designer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAASwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T09:30:44.95Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
